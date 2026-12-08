@@ -8,8 +8,8 @@
 
 include $(TOPDIR)/rules.mk
 
-VER_MAIN:=3.8.1
-VER_BETA:=
+VER_MAIN:=3.10.0
+VER_BETA:=beta
 SUB_FOLDER:=$(VER_MAIN)_wanji
 
 PKG_NAME:=lucky
